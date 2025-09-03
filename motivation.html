@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>كلمات تشجيعية 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>كلمات تشجيعية للبنات المبدعات 🌟</h1>
+    <p>كل ضغطة زر = دفعة طاقة جديدة!</p>
+  </header>
+
+  <section>
+    <button onclick="showQuote()">🎁 أعطيني كلمة تشجيعية</button>
+    <p id="quote" style="margin-top: 20px; font-size: 1.2em;"></p>
+  </section>
+
+  <a href="index.html">⬅️ العودة للإنجازات</a>
+
+  <script>
+    const quotes = [
+      "أنتِ قادرة على صنع الفرق 💪",
+      "كل كود تكتبينه هو خطوة نحو المستقبل ✨",
+      "لا يوجد شيء اسمه مستحيل، فقط خطوات لم تُجرب بعد 🚀",
+      "أنتِ مصدر إلهام لغيرك، حتى لو ما لاحظتي 💖",
+      "الخطأ في الكود؟ فرصة للتعلم وليس فشلًا 🔧"
+    ];
+
+    function showQuote() {
+      const random = Math.floor(Math.random() * quotes.length);
+      document.getElementById('quote').textContent = quotes[random];
+    }
+  </script>
+</body>
+</html>
